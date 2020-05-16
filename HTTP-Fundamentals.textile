@@ -1,0 +1,35 @@
+
+****What are the Basic Features of HTTP?
+It is the protocol that allows web servers and browsers to exchange data over the web. It is a request-response protocol.
+It uses the reliable TCP connections by default on TCP port 80. It is stateless means each request is considered as the new request
+
+****What are request methods in HTTP?
+GET, POST, PUT, DELETE, HEAD, OPTIONS, CONNECT.
+
+****What are the differences between GET and POST methods?
+GET is used to request data from a specified resource. GET is one of the most common HTTP methods Whereas POST is used to send data to a server to create/update a resource.
+
+****What is status code in HTTP?
+HTTP response status codes indicate whether a specific HTTP request has been successfully completed. Responses are grouped into five classes: Informational responses (100–199), Successful responses (200–299), Redirects (300–399), Client errors (400–499), and Server errors (500–599).
+
+****What are the header fields in HTTP?
+HTTP header fields provide required information about the request or response, or about the object sent in the message body. There are four types of HTTP message headers: 
+General-header: These header fields have general applicability for both request and response messages. 
+Client Request-header: These header fields have applicability only for request messages.
+Server Response-header: These header fields have applicability only for response messages.
+Entity-header: These header fields define meta-information about the entity-body or, if nobody is present, about the resource identified by the request.
+
+****What is URI?
+URI stands for Uniform Resource Identifier, and it's the official name for those things you see all the time on the Web that begin 'http:' or 'mailto:'
+
+****What are Idempotent methods and why do we call them? 
+An idempotent HTTP method is an HTTP method that can be called many times without different outcomes. It would not matter if the method is called only once, or ten times over. The result should be the same. Of the request methods defined by this specification, PUT, DELETE, and safe request methods are idempotent
+
+****Explain HTTP Request & Response Messages
+HTTP requests are messages sent by the client to initiate an action on the server. The response contains status information about the request and may also contain the requested content. After receiving and interpreting a request message, a server responds with an HTTP response message
+
+****What is Session State in HTTP?
+Session state, is a method keep track of the user session during a series of HTTP requests. Session state allows a developer to store data about a user as he/she navigates through web pages in web application.
+
+****What is HTTPS?
+HTTPS stands for Hypertext Transfer Protocol Secure. It is the protocol where encrypted HTTP data is transferred over a secure connection
