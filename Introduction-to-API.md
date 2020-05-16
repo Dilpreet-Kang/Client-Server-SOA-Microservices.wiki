@@ -2,10 +2,10 @@
 REST stands for representational state transfer. That means that the state itself is not transferred but a mere representation of it is. RES is basically an architectural style of development which follows some rules- It should be stateless, It should access all the resources from the server using only URI, It does not have a session, and it uses one and only one protocol - HTTP.
 
 ****Mention what are the HTTP methods supported by REST?
-Get, post, put and delete and head.
+ Get, post, put and delete and head.
 
 ****Explain the architectural style for creating web API?
-The Web API architecture style is a hybrid style derived from REST, RPC styles( Remote Procedure Call) and SOAP style.
+ The Web API architecture style is a hybrid style derived from REST, RPC styles( Remote Procedure Call) and SOAP style.
 
 ****Explain the RESTFul Web Service?
 Restful Web Service is a lightweight, maintainable, and scalable service that is built on the REST architecture. Just like SOAP (Simple Object Access Protocol), which is used to develop web services by the XML method, RESTful web services use web protocol i.e. HTTP protocol method. RESTful web service implementation defines the method of accessing various resources that are required by the client and he has sent the request to the server through the web browser.
@@ -14,7 +14,7 @@ Restful Web Service is a lightweight, maintainable, and scalable service that is
 A resource is an object with a type, associated data, relationships to other resources, and a set of methods that operate on it. It is similar to an object instance in an object-oriented programming language, with the important difference that only a few standard methods are defined for the resource (corresponding to the standard HTTP GET, POST, PUT and DELETE methods). 
 
 ****Which protocol is used by RESTful web services?
-HTTP
+ HTTP
 
 ****What is messaging in RESTful web services?
 RESTful Web Services make use of HTTP protocols as a medium of communication between client and server. A client sends a message in the form of an HTTP Request and the server responds in the form of an HTTP Response. This technique is termed as Messaging. These messages contain message data and metadata i.e. information about the message itself.
